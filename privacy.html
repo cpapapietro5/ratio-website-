@@ -12,56 +12,50 @@
 <meta property="og:image" content="https://ratiohealthapp.com/assets/img/og-image.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:image" content="https://ratiohealthapp.com/assets/img/og-image.jpg" />
-<meta name="theme-color" content="#f4f1e8" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232F4B3C'/%3E%3Ccircle cx='32' cy='32' r='19' fill='none' stroke='%23F4F1E8' stroke-width='5'/%3E%3Ccircle cx='32' cy='32' r='19' fill='none' stroke='%23E0A183' stroke-width='5' stroke-dasharray='60 60' stroke-linecap='round' transform='rotate(-90 32 32)'/%3E%3C/svg%3E" />
-<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+<meta name="theme-color" content="#FAF8F4" />
 <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png" />
 <link rel="icon" type="image/png" sizes="512x512" href="assets/img/icon-512.png" />
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
 <header class="nav" id="nav">
   <div class="wrap nav-inner">
-    <a href="index.html" class="brand">
-      <svg class="brand-mark" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect width="64" height="64" rx="18" fill="#2F4B3C"/>
-        <circle cx="32" cy="32" r="19" fill="none" stroke="#F4F1E8" stroke-width="5" opacity="0.35"/>
-        <circle cx="32" cy="32" r="19" fill="none" stroke="#E0A183" stroke-width="5" stroke-dasharray="119.4" stroke-dashoffset="42" stroke-linecap="round" transform="rotate(-90 32 32)"/>
-      </svg>
-      <span class="brand-name">Rati<span class="o-mac">o</span></span>
+    <a href="index.html" class="brand" aria-label="Ratiō home">
+      <img class="brand-mark" src="assets/app/icon-128.png" alt="" width="34" height="34" />
+      <span class="brand-name">Ratiō</span>
     </a>
-    <nav class="nav-links">
-      <a href="index.html#how-it-works">How it works</a>
-      <a href="index.html#why">Why it works</a>
-      <a href="index.html#compare">Compare</a>
-      <a href="index.html#accuracy">Proof</a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="index.html#coaches">Coaches</a>
+      <a href="index.html#athletes">Athletes</a>
+      <a href="index.html#nutrition">Nutrition</a>
+      <a href="index.html#privacy">Privacy</a>
       <a href="index.html#faq">FAQ</a>
-      <a href="support.html">Support</a>
-      <a href="privacy.html">Privacy</a>
-      <a href="terms.html">Terms</a>
     </nav>
     <div class="nav-cta">
-      <a href="index.html#waitlist" class="btn btn-primary">Join the waitlist</a>
+      <a href="https://app.ratiohealthapp.com/" class="nav-signin" data-app-link>Sign in</a>
+      <a href="https://app.ratiohealthapp.com/" class="btn btn-primary btn-sm" data-app-link>Get started</a>
     </div>
-    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
-      <svg class="icon-menu" width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M2 5h14M2 9h14M2 13h14" stroke="#262521" stroke-width="1.6" stroke-linecap="round"/></svg>
-      <svg class="icon-close" width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 3l12 12M15 3L3 15" stroke="#262521" stroke-width="1.6" stroke-linecap="round"/></svg>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+      <svg class="icon-menu" width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M2 5h14M2 9h14M2 13h14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      <svg class="icon-close" width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 3l12 12M15 3L3 15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
     </button>
     <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile">
-      <a href="index.html#how-it-works">How it works</a>
-      <a href="index.html#why">Why it works</a>
-      <a href="index.html#compare">Compare</a>
-      <a href="index.html#accuracy">Proof</a>
+      <a href="index.html#coaches">Coaches</a>
+      <a href="index.html#athletes">Athletes</a>
+      <a href="index.html#nutrition">Nutrition</a>
+      <a href="index.html#privacy">Privacy</a>
       <a href="index.html#faq">FAQ</a>
       <a href="support.html">Support</a>
-      <a href="privacy.html">Privacy</a>
-      <a href="terms.html">Terms</a>
-      <a href="index.html#waitlist" class="btn btn-primary btn-block">Join the waitlist</a>
+      <div class="menu-actions">
+        <a href="https://app.ratiohealthapp.com/" class="btn btn-ghost" data-app-link>Sign in</a>
+        <a href="https://app.ratiohealthapp.com/" class="btn btn-primary" data-app-link>Get started</a>
+      </div>
     </nav>
   </div>
 </header>
@@ -70,10 +64,10 @@
   <div class="wrap legal-hero">
     <a href="index.html" class="back-link">
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M15 5l-7 7 7 7" stroke="#2F4B3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <span>Back to Rati<span class="o-mac">o</span></span>
+      <span>Back to Ratiō</span>
     </a>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: August 6, 2026</p>
+    <p class="updated">Last updated: December 28, 2026</p>
   </div>
 
   <div class="wrap legal-body">
@@ -86,13 +80,14 @@
           <li><a href="#photos-ai">Photos & AI analysis</a></li>
           <li><a href="#how-we-use">How we use information</a></li>
           <li><a href="#health-data">Health & fitness data</a></li>
+          <li><a href="#teams">Teams, coaches & athletes</a></li>
           <li><a href="#sharing">How we share information</a></li>
           <li><a href="#third-party">Third-party services</a></li>
           <li><a href="#tracking">Tracking & advertising</a></li>
           <li><a href="#retention">Data retention</a></li>
           <li><a href="#your-rights">Your rights & choices</a></li>
           <li><a href="#data-deletion">Account & data deletion</a></li>
-          <li><a href="#children">Children's privacy</a></li>
+          <li><a href="#children">Children & teens (under 18)</a></li>
           <li><a href="#security">Security</a></li>
           <li><a href="#international">International transfers</a></li>
           <li><a href="#changes">Changes to this policy</a></li>
@@ -102,7 +97,7 @@
 
       <article class="legal-content">
         <h2 id="overview">Overview</h2>
-        <p>Ratiō ("Ratiō," "we," "us," or "our") builds an AI-powered calorie and macro tracking app for iOS. This Privacy Policy explains what information we collect when you use the Ratiō app and website (together, the "Services"), how we use and share it, and the choices and rights you have.</p>
+        <p>Ratiō ("Ratiō," "we," "us," or "our") builds an app for athletes and the programs that coach them: AI-assisted calorie and macro tracking, plus team features that let coaches program training and see how their athletes are training and fuelling. This Privacy Policy explains what information we collect when you use the Ratiō app and website (together, the "Services"), how we use and share it, and the choices and rights you have.</p>
         <p>By using Ratiō, you agree to the collection and use of information as described in this policy. If you do not agree, please do not use the Services. This policy is written to meet Apple's App Store requirements for privacy disclosures, including our Privacy Nutrition Label and in-app account deletion requirements.</p>
 
         <h2 id="info-we-collect">Information we collect</h2>
@@ -112,6 +107,7 @@
           <li><strong>Profile & goals data:</strong> age, sex, height, starting weight, target weight, activity level, and dietary preferences used to calculate your calorie and macro targets.</li>
           <li><strong>Food photos:</strong> images you capture or upload of meals for AI analysis.</li>
           <li><strong>Logged data:</strong> meals, water intake, exercise/calories burned, weight check-ins, and streak activity you enter manually.</li>
+          <li><strong>Team information (only if you use team features):</strong> for coaches and staff, the name and title you enter, the school, club or organization and teams you create, and the training blocks, sessions, templates and replies you write; for athletes, the display name, position and class year you enter when joining, your workout logs (completion, the weights, reps and sets you record, effort ratings and notes) and your maxes. See <a href="#teams" style="color:var(--green); font-weight:600;">Teams, coaches & athletes</a>.</li>
           <li><strong>Communications:</strong> messages you send us for support, feedback, or via the waitlist form.</li>
         </ul>
         <h3>Information collected automatically</h3>
@@ -122,7 +118,7 @@
         </ul>
         <h3>Information from other sources</h3>
         <ul>
-          <li><strong>Apple HealthKit (optional):</strong> if you choose to connect Apple Health, we may read and write data such as active energy burned, body weight, and dietary energy, strictly to sync your tracking across apps you use.</li>
+          <li><strong>Apple Health / Health Connect (optional, off by default):</strong> if you turn on health sync, Ratiō reads your active energy burned and your most recent body weight, and writes the meals you log (calories, protein, carbs, fat, and fiber, sugar and sodium when available) and your Ratiō weigh-ins back to Apple Health on iPhone or Health Connect on Android, strictly to keep your tracking in sync across the apps you use.</li>
           <li><strong>Sign in with Apple:</strong> if you use this option, we receive the identifier and email (or private relay email) Apple shares with your consent.</li>
         </ul>
 
@@ -130,9 +126,9 @@
         <p>When you choose to analyze a meal — either by photographing it or by typing a description of what you ate — that image or text is sent securely to <strong>Anthropic PBC</strong> (United States), the provider of the Claude AI model, by way of Ratiō's own server, so it can identify ingredients, estimate portion sizes, and calculate calories and macronutrients. Here's specifically what happens:</p>
         <ul>
           <li><strong>We ask you first.</strong> Ratiō requests your explicit permission before it sends anything to a third-party AI provider, and shows you what will be sent and who will receive it at that moment. You can withdraw that permission at any time in Profile → Privacy & AI. If you decline, nothing is ever sent, and you can still log every meal by entering the food and its macros yourself.</li>
-          <li><strong>Only the meal itself is sent.</strong> The photo or description is the only thing included — not your name, email, age, sex, height, weight, goals, workouts, your other logged meals, or your location.</li>
-          <li>Photos and descriptions are transmitted over encrypted connections (TLS) to our servers and to Anthropic for the sole purpose of nutritional analysis.</li>
-          <li><strong>Not used to train AI models.</strong> Under Anthropic's Commercial Terms of Service, the photos and descriptions Ratiō sends are not used to train Anthropic's models.</li>
+          <li><strong>Only what the feature needs is sent.</strong> For meal analysis, that is the meal photo or photos you choose, or the description you type; when you ask Ratiō to adjust an estimate, your note is sent together with the item list already on screen. For the optional weekly coach, it is your week's summary numbers: average calories and macros and your targets, the number of days logged and on target and which weekdays you logged, workout count and minutes, average water against your goal, your goal (lose, maintain or gain) and your weight change over the week. Your name, email, age, sex, height, individual logged meals, photos from other meals and location are never included.</li>
+          <li>Photos and descriptions are transmitted over encrypted connections (TLS) to our servers and to Anthropic for the sole purpose of producing the nutrition estimate or weekly note you asked for.</li>
+          <li><strong>Not used to train AI models.</strong> Under Anthropic's Commercial Terms of Service, the photos, descriptions and numbers Ratiō sends are not used to train Anthropic's models.</li>
           <li>We retain food photos so you can review your meal history in the app. You can delete an individual photo at any time from your meal log.</li>
           <li>We do <strong>not</strong> use your food photos — or any data derived from them — for marketing, advertising, or use-based data mining, whether by Ratiō or by any third party. Photos are used solely to power the nutrition-analysis feature you initiated, and we do not sell your photos to anyone.</li>
           <li>Camera and photo library access is requested only when you choose to log a meal, and you can revoke this permission at any time in iOS Settings — Ratiō will simply prompt you to select a photo manually instead.</li>
@@ -155,14 +151,32 @@
           <li>We do <strong>not</strong> use HealthKit data — or disclose it to any third party — for advertising, marketing, or other use-based data mining purposes. We do not sell your health or fitness data to data brokers or advertising networks. HealthKit data is used only to improve your health-management experience within Ratiō.</li>
           <li>Data synced via HealthKit is used only to power features you've enabled and is never combined with advertising profiles.</li>
           <li>Health-related data is encrypted in transit and at rest.</li>
-          <li>You can disconnect Apple Health access at any time from iOS Settings → Privacy & Security → Health.</li>
+          <li>Health data is never shown to coaches or teammates, including when you are on a team.</li>
+          <li>You can turn health sync off at any time in Profile → Devices, and disconnect Apple Health access from iOS Settings → Privacy & Security → Health (or Health Connect permissions in Android settings).</li>
         </ul>
         <div class="legal-note">If you are located in California, health data of this kind may also be protected under the California Confidentiality of Medical Information Act (CMIA) and the California Consumer Privacy Act (CCPA); if you are in Washington, it may be protected under the My Health My Data Act. See <a href="#your-rights" style="color:var(--green-dark); font-weight:600;">Your Rights & Choices</a> below.</div>
+
+        <h2 id="teams">Teams, coaches & athletes</h2>
+        <p>Ratiō's team features let a school, club or other athletic program set up an organization and teams, and let coaches program training for the athletes on those teams. Using them is optional — Ratiō works on its own without joining a team.</p>
+        <h3>How someone joins a team</h3>
+        <p>Athletes join only by entering a code (or scanning a QR code) that a coach gives them. Before anything is shared, the app shows which team the code belongs to and exactly what that team's coaching staff will be able to see. Coaches and staff join an organization the same way, with a code from its administrator.</p>
+        <h3>What your coaches can see</h3>
+        <ul>
+          <li><strong>Always, while you are on the team:</strong> your display name, position and year on that team; whether you completed each workout assigned to you, the weights, reps and sets you record, your effort rating and any note you add; and your maxes (one-rep maxes), which your coaches can also set and update for you.</li>
+          <li><strong>Only while nutrition sharing is on:</strong> your daily calorie and macro totals and your calorie target, and the names and amounts of the foods you log. Nutrition sharing starts on when you join, the app tells you so before you join, and you can turn it off at any time in the Team tab. When it is off, your coaches see no nutrition information at all.</li>
+          <li><strong>Never:</strong> your meal photos; your weight, body measurements or progress photos; your water, fasting or anything from Apple Health or Health Connect; your email address; and your age, sex or height.</li>
+        </ul>
+        <p>Coaches see this information only for athletes on teams they coach, and only through views designed for coaching. Teammates never see each other's information. Coaches' replies to your workout logs are visible to you.</p>
+        <h3>Leaving a team</h3>
+        <p>You can leave a team at any time, and a coach can remove you from a roster. Either way, that team's coaching staff immediately loses access to all of your information, and your workout logs for that team are deleted. If a team or organization is deleted, its teams, rosters, training programs and the workout logs recorded against them are deleted with it.</p>
+        <h3>Responsibilities of programs and coaches</h3>
+        <p>Schools, clubs and coaches that use Ratiō may use the information they can see only to coach the athletes on their teams. They are responsible for following their own institution's policies and any laws that apply to them, including any parent or guardian notice and consent their program requires before minors share information with staff.</p>
 
         <h2 id="sharing">How we share information</h2>
         <p>We do not sell your personal information. We share information only in the following circumstances:</p>
         <ul>
           <li><strong>Service providers:</strong> vendors who process data on our behalf (e.g. cloud hosting, AI/ML inference, customer support tooling, email delivery), bound by contractual confidentiality and data-use restrictions.</li>
+          <li><strong>With your team's coaching staff:</strong> only if you join a team, and only the information described in <a href="#teams" style="color:var(--green); font-weight:600;">Teams, coaches & athletes</a>.</li>
           <li><strong>Legal reasons:</strong> if required to comply with a law, regulation, legal process, or valid governmental request.</li>
           <li><strong>Business transfers:</strong> if Ratiō is involved in a merger, acquisition, or asset sale, your information may be transferred, subject to this policy's protections.</li>
           <li><strong>With your consent:</strong> any other sharing will only happen with your explicit permission.</li>
@@ -175,11 +189,13 @@
           <thead><tr><th>Category</th><th>Purpose</th><th>Data involved</th></tr></thead>
           <tbody>
             <tr><td>Cloud hosting & database</td><td>Store account and log data securely</td><td>Account data, logs</td></tr>
-            <tr><td>AI/ML analysis — Anthropic PBC (Claude)</td><td>Identify food and estimate nutrition from meal photos and descriptions</td><td>Food photos, meal descriptions</td></tr>
+            <tr><td>AI/ML analysis — Anthropic PBC (Claude)</td><td>Identify food and estimate nutrition from meal photos and descriptions; write the optional weekly coaching note</td><td>Food photos, meal descriptions, the weekly summary numbers described above</td></tr>
+            <tr><td>Food product database — Open Food Facts</td><td>Look up packaged foods when you scan a barcode or search for a brand</td><td>The barcode number or search text, sent directly from your device (no account information)</td></tr>
             <tr><td>Crash & performance monitoring</td><td>Diagnose bugs and app stability</td><td>Device data, diagnostics</td></tr>
             <tr><td>Product analytics</td><td>Understand feature usage in aggregate</td><td>Usage events (no photos)</td></tr>
             <tr><td>Email delivery</td><td>Account, waitlist, and transactional emails</td><td>Email address</td></tr>
             <tr><td>Payment processing (App Store)</td><td>Process subscriptions</td><td>Handled entirely by Apple; we never see your card details</td></tr>
+            <tr><td>Subscription management — RevenueCat</td><td>Track whether your subscription is active across devices</td><td>An app user ID and your App Store purchase and subscription status</td></tr>
           </tbody>
         </table>
         <p>A full, current list of sub-processors is available on request — see <a href="#contact" style="color:var(--green); font-weight:600;">Contact Us</a>.</p>
@@ -188,7 +204,7 @@
         <p>Ratiō does <strong>not</strong> use third-party advertising SDKs to track you across other companies' apps and websites. We do not request App Tracking Transparency (ATT) permission because we do not perform cross-app/cross-site tracking for advertising purposes. If this ever changes, we will update this policy and request your permission via the iOS ATT prompt beforehand, as required by Apple.</p>
 
         <h2 id="retention">Data retention</h2>
-        <p>We retain your information for as long as your account is active, or as needed to provide the Services. If you delete your account, we delete or anonymize your personal data within 30 days, except where we are required to retain it for legal, tax, or security purposes (e.g. fraud prevention records), which we retain only as long as necessary for that purpose.</p>
+        <p>We retain your information for as long as your account is active, or as needed to provide the Services. If you delete your account, we delete or anonymize your personal data within 30 days, except where we are required to retain it for legal, tax, or security purposes (e.g. fraud prevention records), which we retain only as long as necessary for that purpose. Team information is kept while you are on the team; see <a href="#teams" style="color:var(--green); font-weight:600;">Leaving a team</a> for what happens when you leave.</p>
 
         <h2 id="your-rights">Your rights & choices</h2>
         <p>Depending on where you live, you may have the right to:</p>
@@ -206,13 +222,24 @@
         <p>In compliance with App Store Review Guideline 5.1.1(v), you can permanently delete your Ratiō account and associated data directly in the app:</p>
         <ol>
           <li>Open Ratiō and go to <strong>Profile</strong>.</li>
-          <li>Tap <strong>Settings → Account → Delete Account</strong>.</li>
+          <li>Scroll to <strong>Account</strong> and tap <strong>Delete Account</strong>.</li>
           <li>Confirm deletion. This immediately and irreversibly begins deleting your account — it is not simply deactivated or disabled.</li>
         </ol>
-        <p>Your personal data, food logs, photos, and profile information are permanently deleted from our active systems within 30 days, except where retention is legally required. We will send you a confirmation email once deletion is complete. If you're unable to access the app, you can request deletion by emailing <a href="mailto:info@ratiohealthapp.com" style="color:var(--green); font-weight:600;">info@ratiohealthapp.com</a> from your account's registered email address.</p>
+        <p>Your personal data, food logs, photos, profile information, team memberships, workout logs and maxes are permanently deleted from our active systems within 30 days, except where retention is legally required. We will send you a confirmation email once deletion is complete. If you're unable to access the app, you can request deletion by emailing <a href="mailto:info@ratiohealthapp.com" style="color:var(--green); font-weight:600;">info@ratiohealthapp.com</a> from your account's registered email address.</p>
 
-        <h2 id="children">Children's privacy</h2>
-        <p>Ratiō is not directed to children under 13 (or the minimum age required in your country), and we do not knowingly collect personal information from children. If we learn we have collected data from a child under this age, we will delete it promptly. Parents or guardians who believe their child has provided us with personal information should contact us immediately.</p>
+        <h2 id="children">Children & teens (under 18)</h2>
+        <h3>Children under 13</h3>
+        <p>Ratiō is not for children under 13 (or the minimum age of digital consent in your country, if higher — for example, 16 in parts of the EEA). The app asks for your age when you set up nutrition tracking and does not accept an age under 13, and we do not knowingly collect personal information from children under 13. If we learn that we have, we will delete it promptly. A parent or guardian who believes their child under 13 has given us personal information should contact us at <a href="mailto:info@ratiohealthapp.com" style="color:var(--green); font-weight:600;">info@ratiohealthapp.com</a>.</p>
+        <h3>Teens aged 13 to 17</h3>
+        <p>Because Ratiō is used by high school athletic programs, many athletes on Ratiō are between 13 and 17. As our <a href="terms.html" style="color:var(--green); font-weight:600;">Terms of Service</a> require, anyone between the minimum age and the age of majority where they live may use Ratiō only with the involvement and consent of a parent or legal guardian. For these users:</p>
+        <ul>
+          <li><strong>The same limits apply to coaches.</strong> Coaches see only what is listed in <a href="#teams" style="color:var(--green); font-weight:600;">What your coaches can see</a> — never meal photos, weight, body measurements, progress photos or health data — and a teen can turn nutrition sharing off, or leave the team, at any time.</li>
+          <li><strong>No sale, no targeted advertising.</strong> We do not sell personal information of anyone, including teens, do not share it for cross-context behavioral advertising, and do not show third-party ads.</li>
+          <li><strong>AI analysis is still optional.</strong> Nothing is sent to our AI provider without the explicit permission described in <a href="#photos-ai" style="color:var(--green); font-weight:600;">Photos & AI analysis</a>, and declining leaves every feature that doesn't need AI working.</li>
+          <li><strong>General wellness only.</strong> Calorie and macro targets are general estimates, not medical advice. Teens should involve a parent, guardian, doctor or registered dietitian before making significant changes to how they eat.</li>
+        </ul>
+        <h3>Parent and guardian requests</h3>
+        <p>A parent or legal guardian of a user under 18 can ask us to access, correct, stop the sharing of, or delete their teen's information, including removing them from a team, by emailing <a href="mailto:info@ratiohealthapp.com" style="color:var(--green); font-weight:600;">info@ratiohealthapp.com</a>. We may ask for information to confirm that the request comes from the user's parent or guardian before we act on it.</p>
 
         <h2 id="security">Security</h2>
         <p>We use industry-standard safeguards to protect your information, including encryption in transit (TLS) and at rest, access controls, and regular security review of our infrastructure. No method of transmission or storage is 100% secure, so we cannot guarantee absolute security, but we work to protect your data using practices appropriate to its sensitivity.</p>
@@ -234,9 +261,52 @@
 
 <footer>
   <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
+          <img class="brand-mark" src="assets/app/icon-128.png" alt="" width="34" height="34" />
+          <span class="brand-name">Ratiō</span>
+        </a>
+        <p>Training and nutrition for athletes, built for the coaches who program them.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h5>Product</h5>
+          <ul>
+            <li><a href="index.html#coaches">For coaches</a></li>
+            <li><a href="index.html#athletes">For athletes</a></li>
+            <li><a href="index.html#nutrition">Nutrition</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Get Ratiō</h5>
+          <ul>
+            <li><a href="https://app.ratiohealthapp.com/" data-app-link>Sign in</a></li>
+            <li><a href="https://app.ratiohealthapp.com/" data-app-link>Create an account</a></li>
+            <li><a href="https://apps.apple.com/us/app/rati%C5%8D-ai-calorie-tracker/id6790632661" target="_blank" rel="noopener">iPhone app</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Company</h5>
+          <ul>
+            <li><a href="support.html">Support</a></li>
+            <li><a href="mailto:info@ratiohealthapp.com">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Legal</h5>
+          <ul>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+            <li><a href="delete-account.html">Delete your account</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
     <div class="footer-bottom">
       <span>© 2026 Ratiō. All rights reserved.</span>
-      <span><a href="index.html">Back to home</a></span>
+      <span>Built for Athletes.</span>
     </div>
   </div>
 </footer>
