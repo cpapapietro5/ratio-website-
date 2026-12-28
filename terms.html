@@ -12,56 +12,50 @@
 <meta property="og:image" content="https://ratiohealthapp.com/assets/img/og-image.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:image" content="https://ratiohealthapp.com/assets/img/og-image.jpg" />
-<meta name="theme-color" content="#f4f1e8" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232F4B3C'/%3E%3Ccircle cx='32' cy='32' r='19' fill='none' stroke='%23F4F1E8' stroke-width='5'/%3E%3Ccircle cx='32' cy='32' r='19' fill='none' stroke='%23E0A183' stroke-width='5' stroke-dasharray='60 60' stroke-linecap='round' transform='rotate(-90 32 32)'/%3E%3C/svg%3E" />
-<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+<meta name="theme-color" content="#FAF8F4" />
 <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png" />
 <link rel="icon" type="image/png" sizes="512x512" href="assets/img/icon-512.png" />
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
 <header class="nav" id="nav">
   <div class="wrap nav-inner">
-    <a href="index.html" class="brand">
-      <svg class="brand-mark" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect width="64" height="64" rx="18" fill="#2F4B3C"/>
-        <circle cx="32" cy="32" r="19" fill="none" stroke="#F4F1E8" stroke-width="5" opacity="0.35"/>
-        <circle cx="32" cy="32" r="19" fill="none" stroke="#E0A183" stroke-width="5" stroke-dasharray="119.4" stroke-dashoffset="42" stroke-linecap="round" transform="rotate(-90 32 32)"/>
-      </svg>
-      <span class="brand-name">Rati<span class="o-mac">o</span></span>
+    <a href="index.html" class="brand" aria-label="Ratiō home">
+      <img class="brand-mark" src="assets/app/icon-128.png" alt="" width="34" height="34" />
+      <span class="brand-name">Ratiō</span>
     </a>
-    <nav class="nav-links">
-      <a href="index.html#how-it-works">How it works</a>
-      <a href="index.html#why">Why it works</a>
-      <a href="index.html#compare">Compare</a>
-      <a href="index.html#accuracy">Proof</a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="index.html#coaches">Coaches</a>
+      <a href="index.html#athletes">Athletes</a>
+      <a href="index.html#nutrition">Nutrition</a>
+      <a href="index.html#privacy">Privacy</a>
       <a href="index.html#faq">FAQ</a>
-      <a href="support.html">Support</a>
-      <a href="privacy.html">Privacy</a>
-      <a href="terms.html">Terms</a>
     </nav>
     <div class="nav-cta">
-      <a href="index.html#waitlist" class="btn btn-primary">Join the waitlist</a>
+      <a href="https://app.ratiohealthapp.com/" class="nav-signin" data-app-link>Sign in</a>
+      <a href="https://app.ratiohealthapp.com/" class="btn btn-primary btn-sm" data-app-link>Get started</a>
     </div>
-    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
-      <svg class="icon-menu" width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M2 5h14M2 9h14M2 13h14" stroke="#262521" stroke-width="1.6" stroke-linecap="round"/></svg>
-      <svg class="icon-close" width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 3l12 12M15 3L3 15" stroke="#262521" stroke-width="1.6" stroke-linecap="round"/></svg>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+      <svg class="icon-menu" width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M2 5h14M2 9h14M2 13h14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      <svg class="icon-close" width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 3l12 12M15 3L3 15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
     </button>
     <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile">
-      <a href="index.html#how-it-works">How it works</a>
-      <a href="index.html#why">Why it works</a>
-      <a href="index.html#compare">Compare</a>
-      <a href="index.html#accuracy">Proof</a>
+      <a href="index.html#coaches">Coaches</a>
+      <a href="index.html#athletes">Athletes</a>
+      <a href="index.html#nutrition">Nutrition</a>
+      <a href="index.html#privacy">Privacy</a>
       <a href="index.html#faq">FAQ</a>
       <a href="support.html">Support</a>
-      <a href="privacy.html">Privacy</a>
-      <a href="terms.html">Terms</a>
-      <a href="index.html#waitlist" class="btn btn-primary btn-block">Join the waitlist</a>
+      <div class="menu-actions">
+        <a href="https://app.ratiohealthapp.com/" class="btn btn-ghost" data-app-link>Sign in</a>
+        <a href="https://app.ratiohealthapp.com/" class="btn btn-primary" data-app-link>Get started</a>
+      </div>
     </nav>
   </div>
 </header>
@@ -70,7 +64,7 @@
   <div class="wrap legal-hero">
     <a href="index.html" class="back-link">
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M15 5l-7 7 7 7" stroke="#2F4B3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <span>Back to Rati<span class="o-mac">o</span></span>
+      <span>Back to Ratiō</span>
     </a>
     <h1>Terms of Service</h1>
     <p class="updated">Last updated: August 6, 2026 &nbsp;·&nbsp; Also serves as the End User License Agreement (EULA) for the Ratiō iOS app.</p>
@@ -82,9 +76,9 @@
         <h5>On this page</h5>
         <ul>
           <li><a href="#agreement">1. Agreement to these terms</a></li>
-          <li><a href="#eligibility">2. Who can use Rati<span class="o-mac">o</span></a></li>
+          <li><a href="#eligibility">2. Who can use Ratiō</a></li>
           <li><a href="#account">3. Your account</a></li>
-          <li><a href="#license">4. License to use Rati<span class="o-mac">o</span></a></li>
+          <li><a href="#license">4. License to use Ratiō</a></li>
           <li><a href="#subscriptions">5. Subscriptions & billing</a></li>
           <li><a href="#health">6. Health & medical disclaimer</a></li>
           <li><a href="#accuracy">7. AI estimates & accuracy</a></li>
@@ -314,9 +308,52 @@
 
 <footer>
   <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
+          <img class="brand-mark" src="assets/app/icon-128.png" alt="" width="34" height="34" />
+          <span class="brand-name">Ratiō</span>
+        </a>
+        <p>Training and nutrition for athletes, built for the coaches who program them.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h5>Product</h5>
+          <ul>
+            <li><a href="index.html#coaches">For coaches</a></li>
+            <li><a href="index.html#athletes">For athletes</a></li>
+            <li><a href="index.html#nutrition">Nutrition</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Get Ratiō</h5>
+          <ul>
+            <li><a href="https://app.ratiohealthapp.com/" data-app-link>Sign in</a></li>
+            <li><a href="https://app.ratiohealthapp.com/" data-app-link>Create an account</a></li>
+            <li><a href="https://apps.apple.com/us/app/rati%C5%8D-ai-calorie-tracker/id6790632661" target="_blank" rel="noopener">iPhone app</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Company</h5>
+          <ul>
+            <li><a href="support.html">Support</a></li>
+            <li><a href="mailto:info@ratiohealthapp.com">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Legal</h5>
+          <ul>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+            <li><a href="delete-account.html">Delete your account</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
     <div class="footer-bottom">
       <span>© 2026 Ratiō. All rights reserved.</span>
-      <span><a href="index.html">Back to home</a></span>
+      <span>Built for Athletes.</span>
     </div>
   </div>
 </footer>

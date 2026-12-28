@@ -2,12 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Ratiō — Snap a photo. Get your macros. Actually stick with it.</title>
-<meta name="description" content="Ratiō is the AI calorie and macro tracker that reads your plate in seconds — the photo-speed of Cal AI with the accuracy of MacroFactor. Built for people who want to lose weight without the tedious logging." />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Ratiō — Built for Athletes. Training and nutrition for your whole team.</title>
+<meta name="description" content="Ratiō puts your team's training program and nutrition in one app. Coaches program the sessions, athletes log every set and every meal, and you see who's on track at a glance. For high school, college and pro programs." />
 
-<meta property="og:title" content="Ratiō — AI Calorie & Macro Tracking" />
-<meta property="og:description" content="Snap a photo. Get accurate calories and macros in seconds. The tracking app you'll actually stick with." />
+<meta property="og:title" content="Ratiō — Built for Athletes" />
+<meta property="og:description" content="Program your team. Keep their nutrition in check. Training and nutrition for high school, college and pro programs." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://ratiohealthapp.com/" />
 <meta property="og:image" content="https://ratiohealthapp.com/assets/img/og-image.jpg" />
@@ -15,458 +15,404 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:site_name" content="Ratiō" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Ratiō — AI Calorie & Macro Tracking" />
-<meta name="twitter:description" content="Snap a photo. Get accurate calories and macros in seconds. The tracking app you'll actually stick with." />
+<meta name="twitter:title" content="Ratiō — Built for Athletes" />
+<meta name="twitter:description" content="Program your team. Keep their nutrition in check." />
 <meta name="twitter:image" content="https://ratiohealthapp.com/assets/img/og-image.jpg" />
 
-<meta name="theme-color" content="#f4f1e8" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232F4B3C'/%3E%3Ccircle cx='32' cy='32' r='19' fill='none' stroke='%23F4F1E8' stroke-width='5'/%3E%3Ccircle cx='32' cy='32' r='19' fill='none' stroke='%23E0A183' stroke-width='5' stroke-dasharray='60 60' stroke-linecap='round' transform='rotate(-90 32 32)'/%3E%3C/svg%3E" />
-<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+<meta name="theme-color" content="#0B0B0A" />
 <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png" />
 <link rel="icon" type="image/png" sizes="512x512" href="assets/img/icon-512.png" />
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/sports/hero-football.webp" fetchpriority="high" />
 <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
-<a class="launch-bar" href="https://apps.apple.com/us/app/rati%C5%8D-ai-calorie-tracker/id6790632661" target="_blank" rel="noopener" aria-label="Ratiō is now live on the App Store — download the free iPhone app">
-  <span class="wrap launch-bar-inner">
-    <span class="launch-bar-left">
-      <span class="launch-pill"><span class="launch-dot"></span>Now live</span>
-      <span class="launch-copy">
-        <span class="launch-title">Rati<span class="o-mac">o</span> is on the App Store</span>
-        <span class="launch-sub">Free on iPhone — snap a photo, get your calories and macros in seconds.</span>
-      </span>
-    </span>
-    <span class="launch-cta">
-      <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 12.53c-.02-2.3 1.88-3.4 1.96-3.45-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.83-.81-3.01-.79-1.55.02-2.98.9-3.78 2.29-1.61 2.8-.41 6.94 1.16 9.21.77 1.11 1.68 2.36 2.88 2.31 1.16-.05 1.6-.75 3-.75s1.79.75 3.01.72c1.24-.02 2.03-1.13 2.79-2.25.88-1.29 1.24-2.54 1.26-2.6-.03-.01-2.42-.93-2.44-3.69M14.8 5.79c.64-.77 1.07-1.85.95-2.92-.92.04-2.03.61-2.69 1.38-.59.68-1.11 1.77-.97 2.82 1.03.08 2.07-.52 2.71-1.28"/></svg>
-      <span>Download free</span>
-      <svg class="launch-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    </span>
-  </span>
-</a>
+<!-- Arc motif from the app icon, reused across dark sections -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="arcGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A6E3BD" stop-opacity="0.9"/>
+      <stop offset="0.6" stop-color="#5FA37E" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#5FA37E" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+</svg>
 
-<header class="nav" id="nav">
+<header class="nav nav-dark" id="nav">
   <div class="wrap nav-inner">
-    <a href="/" class="brand">
-      <svg class="brand-mark" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect width="64" height="64" rx="18" fill="#2F4B3C"/>
-        <circle cx="32" cy="32" r="19" fill="none" stroke="#F4F1E8" stroke-width="5" opacity="0.35"/>
-        <circle cx="32" cy="32" r="19" fill="none" stroke="#E0A183" stroke-width="5" stroke-dasharray="119.4" stroke-dashoffset="42" stroke-linecap="round" transform="rotate(-90 32 32)"/>
-      </svg>
-      <span class="brand-name">Rati<span class="o-mac">o</span></span>
+    <a href="/" class="brand" aria-label="Ratiō home">
+      <img class="brand-mark" src="assets/app/icon-128.png" alt="" width="34" height="34" />
+      <span class="brand-name">Ratiō</span>
     </a>
-    <nav class="nav-links">
-      <a href="#how-it-works">How it works</a>
-      <a href="#why">Why it works</a>
-      <a href="#compare">Compare</a>
-      <a href="#accuracy">Proof</a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#coaches">Coaches</a>
+      <a href="#athletes">Athletes</a>
+      <a href="#nutrition">Nutrition</a>
+      <a href="#privacy">Privacy</a>
       <a href="#faq">FAQ</a>
-      <a href="support.html">Support</a>
-      <a href="privacy.html">Privacy</a>
-      <a href="terms.html">Terms</a>
     </nav>
     <div class="nav-cta">
-      <a href="#waitlist" class="btn btn-primary">Join the waitlist</a>
+      <a href="https://app.ratiohealthapp.com/" class="nav-signin" data-app-link>Sign in</a>
+      <a href="https://app.ratiohealthapp.com/" class="btn btn-primary btn-sm" data-app-link>Get started</a>
     </div>
-    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
-      <svg class="icon-menu" width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M2 5h14M2 9h14M2 13h14" stroke="#262521" stroke-width="1.6" stroke-linecap="round"/></svg>
-      <svg class="icon-close" width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 3l12 12M15 3L3 15" stroke="#262521" stroke-width="1.6" stroke-linecap="round"/></svg>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+      <svg class="icon-menu" width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M2 5h14M2 9h14M2 13h14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      <svg class="icon-close" width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 3l12 12M15 3L3 15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
     </button>
     <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile">
-      <a href="#how-it-works">How it works</a>
-      <a href="#why">Why it works</a>
-      <a href="#compare">Compare</a>
-      <a href="#accuracy">Proof</a>
+      <a href="#coaches">Coaches</a>
+      <a href="#athletes">Athletes</a>
+      <a href="#nutrition">Nutrition</a>
+      <a href="#privacy">Privacy</a>
       <a href="#faq">FAQ</a>
       <a href="support.html">Support</a>
-      <a href="privacy.html">Privacy</a>
-      <a href="terms.html">Terms</a>
-      <a href="#waitlist" class="btn btn-primary btn-block">Join the waitlist</a>
+      <div class="menu-actions">
+        <a href="https://app.ratiohealthapp.com/" class="btn btn-ghost" data-app-link>Sign in</a>
+        <a href="https://app.ratiohealthapp.com/" class="btn btn-primary" data-app-link>Get started</a>
+      </div>
     </nav>
   </div>
 </header>
 
 <main>
   <!-- ============ HERO ============ -->
-  <section class="hero">
+  <section class="hero" id="top">
+    <div class="hero-media" aria-hidden="true">
+      <div class="slide is-active"><img src="assets/sports/hero-football.webp" fetchpriority="high" alt="" style="object-position: 58% 50%;" /></div>
+      <div class="slide"><img data-src="assets/sports/hero-baseball.webp" alt="" style="object-position: 62% 45%;" /></div>
+      <div class="slide"><img data-src="assets/sports/hero-basketball.webp" alt="" style="object-position: 60% 30%;" /></div>
+      <div class="slide"><img data-src="assets/sports/hero-track.webp" alt="" style="object-position: 62% 55%;" /></div>
+      <div class="slide"><img data-src="assets/sports/hero-tennis.webp" alt="" style="object-position: 66% 40%;" /></div>
+      <div class="slide"><img data-src="assets/sports/hero-soccer.webp" alt="" style="object-position: 58% 40%;" /></div>
+      <div class="slide"><img data-src="assets/sports/hero-weights.webp" alt="" style="object-position: 60% 50%;" /></div>
+    </div>
+    <div class="hero-shade" aria-hidden="true"></div>
+    <svg class="hero-arc a1" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="80" fill="none" stroke="url(#arcGrad)" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="260 400" transform="rotate(-80 100 100)"/></svg>
+
     <div class="wrap hero-grid">
-      <div class="hero-copy" data-reveal>
-        <span class="eyebrow"><span class="dot"></span>Now building the waitlist</span>
-        <h1>Lose weight without <span class="underline">logging your life<svg viewBox="0 0 300 12" preserveAspectRatio="none"><path d="M2 9C60 3 240 3 298 9" stroke="#E0A183" stroke-width="5" stroke-linecap="round" fill="none"/></svg></span> away.</h1>
-        <p class="hero-sub">Ratiō reads your plate like a nutritionist would — <strong>snap a photo, get accurate calories and macros in seconds.</strong> The photo-speed of Cal AI, the macro precision of MacroFactor, so tracking finally sticks long enough to actually work.</p>
-
-        <form class="waitlist-form" id="waitlist-form" name="waitlist" method="POST" data-netlify="true" data-netlify-honeypot="bot-field">
-          <input type="hidden" name="form-name" value="waitlist" />
-          <p class="hp-field"><label>Leave this field blank: <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
-          <input type="email" name="email" id="waitlist-email" placeholder="you@email.com" required aria-label="Email address" />
-          <button type="submit" class="btn btn-primary">Get early access</button>
-        </form>
-        <div class="form-success" id="form-success">
-          <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="#2F4B3C"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#F4F1E8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          You're on the list — we'll email you when Ratiō launches.
+      <div class="hero-copy">
+        <a href="#coaches" class="pill-new"><b>New</b> Ratiō for teams — coaches, rosters &amp; programming</a>
+        <h1>Built for <span class="grad">Athletes.</span></h1>
+        <p class="hero-sub">Program your teams and keep their nutrition in check — in one app. <strong>Coaches build the sessions, athletes log every set and every meal,</strong> and you see who's on track at a glance.</p>
+        <div class="hero-actions">
+          <a href="https://app.ratiohealthapp.com/" class="btn btn-light btn-lg" data-app-link>
+            Get started
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="https://app.ratiohealthapp.com/" class="btn btn-outline-light btn-lg" data-app-link>Sign in</a>
         </div>
-        <p class="form-note">Free to join. No spam, just a heads-up when we launch on iOS.</p>
-
-        <div class="hero-proof">
-          <div class="avatar-stack">
-            <span>A</span><span>M</span><span>J</span><span>+</span>
-          </div>
-          <p class="hero-proof-text"><strong>340+ people</strong> already waiting for launch</p>
+        <div class="hero-meta">
+          <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>High school, college &amp; pro</span>
+          <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>iPhone + web</span>
+          <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Athletes control what's shared</span>
         </div>
       </div>
 
-      <div class="hero-visual" data-reveal>
-        <div class="blob blob-1"></div>
-        <div class="blob blob-2"></div>
+      <div class="hero-phones">
+        <div class="phone p-back p-left"><img src="assets/app/dark/c-overview.webp" width="600" height="1300" alt="The coach's Team tab: 7 of 14 athletes on track, 82% of sessions done and today's training with 12 of 14 logged." /></div>
+        <div class="phone p-front"><img src="assets/app/dark/a-training.webp" width="600" height="1300" alt="An athlete's Training tab: this week's sessions and today's Upper Body Strength, with bench press worked out to 145 lb from their max." /></div>
+        <div class="phone p-back p-right"><img src="assets/app/dark/a-report.webp" width="600" height="1300" alt="An athlete's week in review: 100% of training done and 57% of nutrition days on target." /></div>
+      </div>
+    </div>
 
-        <div class="snap-badge top">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M4 8h2l1.5-2h9L18 8h2a2 2 0 012 2v8a2 2 0 01-2 2H4a2 2 0 01-2-2v-8a2 2 0 012-2z" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.4" stroke="#fff" stroke-width="1.8"/></svg>
-          Analyzing photo…
+    <div class="wrap hero-ticker" role="group" aria-label="Sports shown in the background">
+        <button type="button" class="tick-item is-active" data-slide="0"><span class="bar"><i></i></span>Football</button>
+        <button type="button" class="tick-item" data-slide="1"><span class="bar"><i></i></span>Baseball</button>
+        <button type="button" class="tick-item" data-slide="2"><span class="bar"><i></i></span>Basketball</button>
+        <button type="button" class="tick-item" data-slide="3"><span class="bar"><i></i></span>Track &amp; Field</button>
+        <button type="button" class="tick-item" data-slide="4"><span class="bar"><i></i></span>Tennis</button>
+        <button type="button" class="tick-item" data-slide="5"><span class="bar"><i></i></span>Soccer</button>
+        <button type="button" class="tick-item" data-slide="6"><span class="bar"><i></i></span>Weight room</button>
+    </div>
+  </section>
+
+  <!-- ============ PILLARS ============ -->
+  <section class="section" style="padding-top: 72px;">
+    <div class="wrap">
+      <div class="section-head center" data-reveal>
+        <span class="eyebrow"><span class="dot"></span>The new Ratiō</span>
+        <h2><span class="lead-light">Training and fuel,</span> finally in one place.</h2>
+        <p>Most programs run training out of a spreadsheet and nutrition out of a group chat. Ratiō connects the two, so you can see the whole athlete.</p>
+      </div>
+      <div class="pillars">
+        <div class="card pillar" data-reveal>
+          <span class="icon-tile"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 9.5h17M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M7.5 13.5h3M7.5 16.5h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+          <h3>Program your teams</h3>
+          <p>Build training blocks on a calendar, write sessions by position group, and they show up on every athlete's phone.</p>
         </div>
+        <div class="card pillar" data-reveal>
+          <span class="icon-tile accent"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21c4.4 0 7-3.1 7-7.2 0-4.6-4.2-7.8-7-10.8-2.8 3-7 6.2-7 10.8C5 17.9 7.6 21 12 21z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 17.5a3 3 0 01-3-3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+          <h3>Keep nutrition in check</h3>
+          <p>Athletes log meals with a photo. You see who's under-fuelling for the work before it shows up on the field.</p>
+        </div>
+        <div class="card pillar" data-reveal>
+          <span class="icon-tile slate"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l7.5 3.2v5.3c0 4.7-3.2 8-7.5 9.5-4.3-1.5-7.5-4.8-7.5-9.5V6.2L12 3z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.8 12.2l2.2 2.2 4.4-4.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <h3>Athletes stay in control</h3>
+          <p>Coaches see totals, not meal photos. Weight and body stats are never shared, and nutrition sharing can be turned off.</p>
+        </div>
+      </div>
 
-        <div class="phone">
-          <div class="phone-notch"></div>
-          <div class="phone-screen">
-            <div class="phone-status">
-              <span>9:41</span>
-              <span>●●●●</span>
-            </div>
-            <div class="phone-body">
-              <div class="phone-app-title">Rati<span class="o-mac">o</span></div>
-              <div class="day-strip">
-                <div class="day"><span>M</span><span class="num">27</span></div>
-                <div class="day"><span>T</span><span class="num">28</span></div>
-                <div class="day active"><span>W</span><span class="num">29</span></div>
-                <div class="day"><span>T</span><span class="num">30</span></div>
-                <div class="day"><span>F</span><span class="num">31</span></div>
-              </div>
-
-              <div class="today-card">
-                <div class="today-card-head">
-                  <span class="label">Today</span>
-                  <span class="value">1,480 / 2,260 cal</span>
-                </div>
-                <div class="progress-track"><div class="progress-fill"></div></div>
-
-                <div class="rings">
-                  <div class="ring">
-                    <svg width="56" height="56" viewBox="0 0 64 64">
-                      <circle cx="32" cy="32" r="26" fill="none" stroke="#e7e2d3" stroke-width="7"/>
-                      <circle cx="32" cy="32" r="26" fill="none" stroke="#7fae87" stroke-width="7" stroke-linecap="round" stroke-dasharray="163.4" stroke-dashoffset="46"/>
-                    </svg>
-                    <span class="ring-label">Protein</span>
-                    <span class="ring-value">129 / 180g</span>
-                  </div>
-                  <div class="ring">
-                    <svg width="56" height="56" viewBox="0 0 64 64">
-                      <circle cx="32" cy="32" r="26" fill="none" stroke="#e7e2d3" stroke-width="7"/>
-                      <circle cx="32" cy="32" r="26" fill="none" stroke="#e0a183" stroke-width="7" stroke-linecap="round" stroke-dasharray="163.4" stroke-dashoffset="74"/>
-                    </svg>
-                    <span class="ring-label">Carbs</span>
-                    <span class="ring-value">134 / 243g</span>
-                  </div>
-                  <div class="ring">
-                    <svg width="56" height="56" viewBox="0 0 64 64">
-                      <circle cx="32" cy="32" r="26" fill="none" stroke="#e7e2d3" stroke-width="7"/>
-                      <circle cx="32" cy="32" r="26" fill="none" stroke="#8faec4" stroke-width="7" stroke-linecap="round" stroke-dasharray="163.4" stroke-dashoffset="98"/>
-                    </svg>
-                    <span class="ring-label">Fat</span>
-                    <span class="ring-value">38 / 63g</span>
-                  </div>
-                </div>
-              </div>
-
-              <div class="streak-card">
-                <span>🔥</span> 12 day streak
-              </div>
-            </div>
+      <div class="desk-visual" data-reveal>
+        <div class="browser">
+          <div class="browser-bar"><i></i><i></i><i></i>
+            <span class="url"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2.5" stroke="currentColor" stroke-width="2.2"/><path d="M8 10V7.5a4 4 0 018 0V10" stroke="currentColor" stroke-width="2.2"/></svg>app.ratiohealthapp.com</span>
           </div>
+          <img src="assets/app/coach-overview.webp" width="1600" height="1000" loading="lazy" alt="Ratiō's coach dashboard on a computer: 7 of 14 athletes on track this week, today's training with 12 of 14 logged, a list of athletes who need a conversation, and the training block calendar." />
         </div>
+        <div class="desk-caption"><b>On the big screen.</b> The same account on a laptop gives coaches the full calendar, roster table and session builder.</div>
+      </div>
+    </div>
+  </section>
 
-        <div class="snap-badge bottom">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#2F4B3C"/><path d="M7.5 12.5l3 3L17 9" stroke="#F4F1E8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          412 cal · logged in 3s
+  <!-- ============ SPORTS ============ -->
+  <section class="section sports" aria-labelledby="sports-title">
+    <div class="wrap">
+      <div class="section-head center" data-reveal>
+        <span class="eyebrow"><span class="dot"></span>Every sport</span>
+        <h2 id="sports-title"><span class="lead-light">One app for</span> every team you coach.</h2>
+        <p>Football to swimming, varsity to club. Each team gets its own roster, position groups and program, and admins see every team in one place.</p>
+      </div>
+      <div class="sport-grid">
+        <figure class="sport-tile" data-reveal><img src="assets/sports/tile-football.webp" loading="lazy" alt="" style="object-position: 45% 50%;" /><figcaption><b>FB</b>Football</figcaption></figure>
+        <figure class="sport-tile" data-reveal><img src="assets/sports/tile-baseball.webp" loading="lazy" alt="" style="object-position: 62% 50%;" /><figcaption><b>BSB</b>Baseball</figcaption></figure>
+        <figure class="sport-tile" data-reveal><img src="assets/sports/tile-basketball.webp" loading="lazy" alt="" style="object-position: 40% 50%;" /><figcaption><b>BB</b>Basketball</figcaption></figure>
+        <figure class="sport-tile" data-reveal><img src="assets/sports/tile-track.webp" loading="lazy" alt="" style="object-position: 52% 50%;" /><figcaption><b>T&amp;F</b>Track &amp; Field</figcaption></figure>
+        <figure class="sport-tile" data-reveal><img src="assets/sports/tile-tennis.webp" loading="lazy" alt="" style="object-position: 30% 50%;" /><figcaption><b>TEN</b>Tennis</figcaption></figure>
+        <figure class="sport-tile" data-reveal><img src="assets/sports/tile-soccer.webp" loading="lazy" alt="" style="object-position: 50% 40%;" /><figcaption><b>SOC</b>Soccer</figcaption></figure>
+        <figure class="sport-tile" data-reveal><img src="assets/sports/tile-volleyball.webp" loading="lazy" alt="" style="object-position: 62% 40%;" /><figcaption><b>VB</b>Volleyball</figcaption></figure>
+        <figure class="sport-tile" data-reveal><img src="assets/sports/tile-swim.webp" loading="lazy" alt="" style="object-position: 70% 50%;" /><figcaption><b>SWIM</b>Swimming</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SCREENS (moving) ============ -->
+  <section class="section band on-dark screens" aria-labelledby="screens-title">
+    <div class="wrap">
+      <div class="section-head center" data-reveal>
+        <span class="eyebrow"><span class="dot"></span>Inside the app</span>
+        <h2 id="screens-title">Every screen, built for the work.</h2>
+        <p>Sessions, sets, rest timers, maxes, meals and weekly reports for athletes. Rosters, programs and check-ins for coaches.</p>
+      </div>
+    </div>
+    <div class="marquee" data-marquee>
+      <div class="marquee-track">
+        <figure class="screen"><div class="phone"><img src="assets/app/dark/a-session.webp" width="600" height="1300" loading="lazy" alt="A programmed session with a note from the coach, each lift at the athlete's own weight." /></div><figcaption>Today's session</figcaption></figure>
+        <figure class="screen"><div class="phone"><img src="assets/app/dark/a-sets.webp" width="600" height="1300" loading="lazy" alt="Logging a lift set by set, with the rest timer counting down." /></div><figcaption>Set-by-set logging</figcaption></figure>
+        <figure class="screen"><div class="phone"><img src="assets/app/dark/c-roster.webp" width="600" height="1300" loading="lazy" alt="The coach roster, filtered to who needs attention, with training and meal logging bars for each athlete." /></div><figcaption>The roster</figcaption></figure>
+        <figure class="screen"><div class="phone"><img src="assets/app/dark/a-home.webp" width="600" height="1300" loading="lazy" alt="An athlete Home screen: calories and macros for the day, with today's training underneath." /></div><figcaption>Training + fuel</figcaption></figure>
+        <figure class="screen"><div class="phone"><img src="assets/app/dark/c-program.webp" width="600" height="1300" loading="lazy" alt="The Program calendar: Off-season Strength, week 3 of 6, with a session on each day." /></div><figcaption>The program</figcaption></figure>
+        <figure class="screen"><div class="phone"><img src="assets/app/dark/a-maxes.webp" width="600" height="1300" loading="lazy" alt="An athlete's maxes for back squat, bench press, hang power clean, push press and Romanian deadlift." /></div><figcaption>Maxes</figcaption></figure>
+        <figure class="screen"><div class="phone"><img src="assets/app/dark/c-detail-b.webp" width="600" height="1300" loading="lazy" alt="A coach's view of one athlete: sessions completed, best loads, and average calories against the target." /></div><figcaption>Athlete check-in</figcaption></figure>
+        <figure class="screen"><div class="phone"><img src="assets/app/dark/a-report-b.webp" width="600" height="1300" loading="lazy" alt="The weekly report: sessions done, best loads this week, and fuel on training days." /></div><figcaption>Week in review</figcaption></figure>
+        <figure class="screen"><div class="phone"><img src="assets/app/dark/c-overview.webp" width="600" height="1300" loading="lazy" alt="The coach Team tab: athletes on track, sessions done and today's training." /></div><figcaption>Team at a glance</figcaption></figure>
+        <figure class="screen"><div class="phone"><img src="assets/app/dark/a-training.webp" width="600" height="1300" loading="lazy" alt="An athlete's week of sessions with today's workout ready to start." /></div><figcaption>Training tab</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ COACHES ============ -->
+  <section class="section" id="coaches" style="padding-top: 24px;">
+    <div class="wrap split">
+      <div class="split-copy" data-reveal>
+        <span class="eyebrow"><span class="dot"></span>For coaches &amp; admins</span>
+        <h2>Program the whole season in an afternoon.</h2>
+        <p>Plan on a big screen, coach from your phone. Everything you program shows up on your athletes' phones the moment you save it.</p>
+        <ul class="feature-list">
+          <li><span class="tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><strong>Training blocks on a calendar</strong><span>Off-season, pre-season, in-season — each block is a named date range with its own weeks.</span></div></li>
+          <li><span class="tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><strong>Sessions by position group</strong><span>Program linemen and skill players separately, or the whole team at once. Supersets, rest and notes included.</span></div></li>
+          <li><span class="tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><strong>Percentages become real weights</strong><span>Write "5 × 5 @ 77.5%" once. Every athlete sees their own number, worked out from their max.</span></div></li>
+          <li><span class="tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><strong>Every team, one program</strong><span>Admins and strength staff run football, baseball and track from the same sidebar. Copy a week, reuse a template.</span></div></li>
+        </ul>
+      </div>
+      <div class="shot-wrap" data-reveal>
+        <div class="shot"><img src="assets/app/program-calendar.webp" width="1600" height="1000" loading="lazy" alt="The Program calendar: an Off-season Strength block in week 3 of 6, with a session for each day of the week." /></div>
+        <div class="shot-tag"><span class="big">Week 3</span> of 6 · Off-season Strength</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ATHLETES ============ -->
+  <section class="section" id="athletes">
+    <div class="wrap split reverse">
+      <div class="split-copy" data-reveal>
+        <span class="eyebrow"><span class="dot"></span>For athletes</span>
+        <h2>Open the app. Today's session is right there.</h2>
+        <p>No PDFs, no whiteboard photos. Athletes see exactly what to do, at their weights, and log it set by set.</p>
+        <ul class="feature-list">
+          <li><span class="tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><strong>Their weights, already worked out</strong><span>"145 lb · 77.5% of 190" — no math between sets.</span></div></li>
+          <li><span class="tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><strong>Log every set, with a rest timer</strong><span>Tick a set and the rest timer starts from the time the coach wrote.</span></div></li>
+          <li><span class="tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><strong>"Last time" on every lift</strong><span>See what they moved last session, so every week builds on the one before.</span></div></li>
+          <li><span class="tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><strong>Notes both ways</strong><span>Coaches leave a cue on the session; athletes leave a note on their log, and coaches can reply.</span></div></li>
+        </ul>
+      </div>
+      <div class="phones" data-reveal>
+        <div class="float-chip" style="left: -18px; top: 52%;"><span class="dot"></span>Rest <span class="k">1:30</span></div>
+        <div class="phone"><img src="assets/app/athlete-session.webp" width="780" height="1691" loading="lazy" alt="A session on iPhone with a note from the coach and bench press set to 145 lb." /></div>
+        <div class="phone lower"><img src="assets/app/athlete-sets.webp" width="780" height="1691" loading="lazy" alt="Logging a lift set by set, with weight and reps for each set." /></div>
+        <div class="float-chip" style="right: -12px; bottom: 4%;">Last time <span class="k">145 lb</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NUTRITION (dark band) ============ -->
+  <section class="section band on-dark" id="nutrition">
+    <div class="wrap nutri-grid">
+      <div class="nutri-visual" data-reveal>
+        <div class="float-chip attention"><span class="dot red"></span><span>Needs attention · <span class="k">62%</span> of calorie target</span></div>
+        <div class="shot shot-card"><img src="assets/app/coach-athlete-nutrition.webp" width="1000" height="700" loading="lazy" alt="A coach's view of one athlete's nutrition: averaging 2,368 of a 3,800 calorie target, with a bar for each day and the meals logged." /></div>
+        <div class="phone"><img src="assets/app/dark/a-home.webp" width="600" height="1300" loading="lazy" alt="An athlete's Home screen in dark mode: 1,840 of 3,200 calories, protein, carbs and fat rings, and today's training underneath." /></div>
+      </div>
+      <div class="split-copy" data-reveal>
+        <span class="eyebrow"><span class="dot"></span>Team nutrition</span>
+        <h2>Keep your team's nutrition in check.</h2>
+        <p>Athletes snap a photo of their plate and Ratiō estimates calories and macros in seconds. You see who's fuelling for the work — and who needs a conversation.</p>
+        <ul class="feature-list">
+          <li><span class="tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><strong>Photo, barcode or search</strong><span>Snap a meal, scan a package, or search thousands of foods. Every number can be edited before saving.</span></div></li>
+          <li><span class="tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><strong>"On track" at a glance</strong><span>The team view flags who's training but not eating enough to recover — sessions and meals, side by side.</span></div></li>
+          <li><span class="tick"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><strong>A weekly report for every athlete</strong><span>Training completed, best loads and how they ate on training days, in one summary.</span></div></li>
+        </ul>
+        <div class="stat-row">
+          <div class="stat"><b>Seconds</b><span>to log a meal from a photo</span></div>
+          <div class="stat"><b>3 ways</b><span>to log: photo, barcode or search</span></div>
+          <div class="stat"><b>0</b><span>meal photos shown to coaches</span></div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ============ HOW IT WORKS ============ -->
-  <section id="how-it-works">
+  <!-- ============ PRIVACY ============ -->
+  <section class="section" id="privacy">
     <div class="wrap">
-      <div class="section-head" data-reveal>
-        <span class="eyebrow"><span class="dot"></span>How it works</span>
-        <h2>Three steps. Ten seconds. Done.</h2>
-        <p>No search bars, no scrolling through barcode databases, no guessing portion sizes. Just point your camera at your food.</p>
+      <div class="section-head center" data-reveal>
+        <span class="eyebrow"><span class="dot"></span>Privacy by design</span>
+        <h2><span class="lead-light">What coaches see —</span> and what they never do.</h2>
+        <p>Athletes can see exactly what's shared right in the app, and can turn nutrition sharing off any time.</p>
       </div>
+      <div class="see-grid">
+        <div class="card see always" data-reveal>
+          <h3><span class="tag">Always</span></h3>
+          <ul>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#3C6E55" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Name, position and year on the team</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#3C6E55" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Assigned workouts completed, weights, reps, effort and notes</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#3C6E55" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>One-rep maxes</li>
+          </ul>
+        </div>
+        <div class="card see sharing" data-reveal>
+          <h3><span class="tag">If the athlete shares</span></h3>
+          <ul>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#C97B5A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Daily calorie and macro totals, and calorie target</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#C97B5A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>The foods they log — names and amounts</li>
+          </ul>
+        </div>
+        <div class="card see never" data-reveal>
+          <h3><span class="tag">Never</span></h3>
+          <ul>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17" stroke="#8C8779" stroke-width="2.2" stroke-linecap="round"/></svg>Meal photos</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17" stroke="#8C8779" stroke-width="2.2" stroke-linecap="round"/></svg>Weight, body measurements or progress photos</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17" stroke="#8C8779" stroke-width="2.2" stroke-linecap="round"/></svg>Water, fasting, or anything from Apple Health</li>
+          </ul>
+        </div>
+      </div>
+      <p class="fine">Teammates never see each other's data. Full details in our <a href="privacy.html" style="color:var(--primary); font-weight:600;">Privacy Policy</a>.</p>
+    </div>
+  </section>
 
+  <!-- ============ HOW IT STARTS ============ -->
+  <section class="section" id="how" style="padding-top: 24px;">
+    <div class="wrap">
+      <div class="section-head center" data-reveal>
+        <span class="eyebrow"><span class="dot"></span>Getting started</span>
+        <h2><span class="lead-light">Your team,</span> set up in minutes.</h2>
+      </div>
       <div class="steps">
-        <div class="step" data-reveal>
-          <div class="step-num">1</div>
-          <div class="step-media">
-            <img src="assets/img/gallery-bowl-white.jpg" alt="A plate of food being photographed for logging" loading="lazy" />
-            <div class="step-overlay"><div class="scan-frame"><span class="c3"></span><span class="c4"></span></div></div>
-          </div>
-          <h3>Snap a photo</h3>
-          <p>Open Ratiō and take a picture of whatever's on your plate — homemade, takeout, or a burger you're not proud of. No prep needed.</p>
+        <div class="card step" data-reveal>
+          <span class="step-num">1</span>
+          <h3>Create your program</h3>
+          <p>Sign up as a coach, name your school or club, and add your teams — on the web or on iPhone.</p>
         </div>
-
-        <div class="step" data-reveal>
-          <div class="step-num">2</div>
-          <div class="step-media">
-            <img src="assets/img/gallery-bowl-rainbow.jpg" alt="AI analyzing ingredients and portions" loading="lazy" />
-            <div class="step-overlay">
-              <div class="snap-badge" style="position:static;">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 2l1.8 5.2L19 9l-5.2 1.8L12 16l-1.8-5.2L5 9l5.2-1.8L12 2z" fill="#fff"/></svg>
-                Identifying ingredients…
-              </div>
-            </div>
-          </div>
-          <h3>AI does the math</h3>
-          <p>Ratiō identifies each ingredient, estimates portion size from the image, and cross-checks it against a nutrition database built for accuracy — not guesswork.</p>
+        <div class="card step" data-reveal>
+          <span class="step-num">2</span>
+          <h3>Athletes join with a code</h3>
+          <p>Share a six-character code, or put the QR code on the screen in the weight room. They scan and they're in.</p>
+          <span class="code-demo">FB4X9M <small>Athlete code</small></span>
         </div>
-
-        <div class="step" data-reveal>
-          <div class="step-num">3</div>
-          <div class="step-media">
-            <img src="assets/img/gallery-chicken.jpg" alt="Accurate calorie and macro results" loading="lazy" />
-            <div class="step-overlay">
-              <div class="result-chip">
-                <span class="cal">438 cal</span>
-                <span class="macros"><span class="p">38p</span><span class="c">24c</span><span class="f">19f</span></span>
-              </div>
-            </div>
-          </div>
-          <h3>Get real numbers</h3>
-          <p>Calories and macros logged automatically — protein, carbs, and fat broken down so you know exactly what's fueling your progress.</p>
+        <div class="card step" data-reveal>
+          <span class="step-num">3</span>
+          <h3>Program the week</h3>
+          <p>Start from a template or write your own. Then watch the logs and meals come in as the week goes.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ============ WHY PEOPLE QUIT ============ -->
-  <section id="why">
+  <!-- ============ SOLO ============ -->
+  <section class="section" style="padding-top: 0;">
     <div class="wrap">
-      <div class="why" data-reveal>
-        <div class="wrap">
-          <div class="why-grid">
-            <div class="why-copy">
-              <span class="eyebrow"><span class="dot"></span>The real reason diets fail</span>
-              <h2>Most people don't quit dieting. They quit logging.</h2>
-              <p>Weight loss isn't hard because of willpower — it's hard because tracking your food usually feels like a part-time job. So people track for four days and stop. Ratiō was built to fix the actual point of failure.</p>
-
-              <div class="pain-list">
-                <div class="pain-item">
-                  <div class="pain-icon">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#F4F1E8" stroke-width="1.6"/><path d="M12 7v5l3.5 2" stroke="#F4F1E8" stroke-width="1.6" stroke-linecap="round"/></svg>
-                  </div>
-                  <div>
-                    <h4>Too slow</h4>
-                    <p>Searching a food database, scrolling past ten wrong results, and manually weighing ingredients takes 3–5 minutes per meal. Ratiō takes three seconds.</p>
-                  </div>
-                </div>
-                <div class="pain-item">
-                  <div class="pain-icon">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 12c2-4 6-6 8-6s6 2 8 6c-2 4-6 6-8 6s-6-2-8-6z" stroke="#F4F1E8" stroke-width="1.6"/><circle cx="12" cy="12" r="2.4" stroke="#F4F1E8" stroke-width="1.6"/></svg>
-                  </div>
-                  <div>
-                    <h4>Too imprecise</h4>
-                    <p>Generic barcode apps guess at homemade meals and restaurant food — the exact meals hardest to track and easiest to underestimate.</p>
-                  </div>
-                </div>
-                <div class="pain-item">
-                  <div class="pain-icon">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 3l8 4v5c0 5-3.5 7.5-8 9-4.5-1.5-8-4-8-9V7l8-4z" stroke="#F4F1E8" stroke-width="1.6" stroke-linejoin="round"/></svg>
-                  </div>
-                  <div>
-                    <h4>Too tedious to sustain</h4>
-                    <p>Willpower runs out. A habit that takes ten seconds survives busy weeks, travel, and bad days. One that takes five minutes doesn't.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="why-visual">
-              <img src="assets/img/workout-situps.jpg" alt="Person doing a workout, staying consistent with their fitness routine" loading="lazy" />
-              <div class="stat-float">
-                <div class="stat">
-                  <div class="stat-num">0</div>
-                  <div class="stat-label">food searches or barcode scans needed</div>
-                </div>
-                <div class="stat">
-                  <div class="stat-num">3 sec</div>
-                  <div class="stat-label">average log time with Ratiō</div>
-                </div>
-              </div>
-            </div>
-          </div>
+      <div class="card solo" data-reveal>
+        <div>
+          <span class="eyebrow"><span class="dot"></span>Not on a team?</span>
+          <h2>Ratiō still works for you.</h2>
+          <p>The same AI meal tracking, on your own. Snap a photo to log a meal, hit your protein, and get a calorie target that adapts as you go.</p>
+          <div class="chips"><span>Photo meal logging</span><span>Barcode scanning</span><span>Adaptive targets</span><span>Apple Health sync</span><span>Weekly reports</span></div>
         </div>
+        <a class="appstore" href="https://apps.apple.com/us/app/rati%C5%8D-ai-calorie-tracker/id6790632661" target="_blank" rel="noopener">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 12.53c-.02-2.3 1.88-3.4 1.96-3.45-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.83-.81-3.01-.79-1.55.02-2.98.9-3.78 2.29-1.61 2.8-.41 6.94 1.16 9.21.77 1.11 1.68 2.36 2.88 2.31 1.16-.05 1.6-.75 3-.75s1.79.75 3.01.72c1.24-.02 2.03-1.13 2.79-2.25.88-1.29 1.24-2.54 1.26-2.6-.03-.01-2.42-.93-2.44-3.69M14.8 5.79c.64-.77 1.07-1.85.95-2.92-.92.04-2.03.61-2.69 1.38-.59.68-1.11 1.77-.97 2.82 1.03.08 2.07-.52 2.71-1.28"/></svg>
+          <span><small>Download on the</small><b>App Store</b></span>
+        </a>
       </div>
-    </div>
-  </section>
-
-  <!-- ============ COMPARISON ============ -->
-  <section id="compare">
-    <div class="wrap">
-      <div class="section-head" data-reveal>
-        <span class="eyebrow"><span class="dot"></span>Why Ratiō</span>
-        <h2>Speed <em style="font-style:normal; color:var(--green);">and</em> accuracy. Not one or the other.</h2>
-        <p>Photo-logging apps are fast but rough around the edges. Precision apps are accurate but slow. Ratiō was built to be both.</p>
-      </div>
-
-      <div class="compare-table-wrap" data-reveal>
-        <table class="compare-table">
-          <thead>
-            <tr>
-              <th></th>
-              <th class="highlight">Rati<span class="o-mac">o</span></th>
-              <th>Photo-only apps</th>
-              <th>Manual macro apps</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Log a meal from a photo</td>
-              <td class="highlight-col"><span class="compare-plate">✓ 3 sec</span></td>
-              <td>✓ Fast</td>
-              <td><span class="icon-no">✕ Manual entry</span></td>
-            </tr>
-            <tr>
-              <td>Accurate macro breakdown</td>
-              <td class="highlight-col"><span class="compare-plate">✓ Precise</span></td>
-              <td><span class="icon-no">Often rough</span></td>
-              <td>✓ Precise</td>
-            </tr>
-            <tr>
-              <td>Works on homemade meals</td>
-              <td class="highlight-col"><span class="compare-plate">✓</span></td>
-              <td><span class="icon-no">Hit or miss</span></td>
-              <td>✓ (manually)</td>
-            </tr>
-            <tr>
-              <td>Adapts targets as you progress</td>
-              <td class="highlight-col"><span class="compare-plate">✓</span></td>
-              <td><span class="icon-no">✕</span></td>
-              <td>✓</td>
-            </tr>
-            <tr>
-              <td>Time per meal logged</td>
-              <td class="highlight-col"><span class="compare-plate">~3 seconds</span></td>
-              <td>~15 seconds</td>
-              <td>3–5 minutes</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ============ ACCURACY DEMO ============ -->
-  <section id="accuracy">
-    <div class="wrap">
-      <div class="section-head" data-reveal>
-        <span class="eyebrow"><span class="dot"></span>Proof, not promises</span>
-        <h2>This is what Ratiō sees in three seconds.</h2>
-        <p>No cherry-picked salads. Here's the actual output format on three real meals — the exact kind of food generic apps guess wrong.</p>
-      </div>
-      <div class="demo-strip" data-reveal>
-        <div class="demo-card">
-          <div class="demo-media">
-            <img src="assets/img/gallery-bowl-blue.jpg" alt="Loaded grain bowl with egg and avocado analyzed by Ratiō" loading="lazy" />
-          </div>
-          <div class="demo-result">
-            <div class="demo-result-head"><span class="demo-cal">406 cal</span><span class="demo-tag">Loaded grain bowl</span></div>
-            <div class="demo-macros">
-              <span class="p">22g protein</span>
-              <span class="c">35g carbs</span>
-              <span class="f">21g fat</span>
-            </div>
-          </div>
-        </div>
-        <div class="demo-card">
-          <div class="demo-media">
-            <img src="assets/img/gallery-burger.jpg" alt="Cheeseburger analyzed by Ratiō" loading="lazy" />
-          </div>
-          <div class="demo-result">
-            <div class="demo-result-head"><span class="demo-cal">742 cal</span><span class="demo-tag">Double cheeseburger</span></div>
-            <div class="demo-macros">
-              <span class="p">41g protein</span>
-              <span class="c">38g carbs</span>
-              <span class="f">46g fat</span>
-            </div>
-          </div>
-        </div>
-        <div class="demo-card">
-          <div class="demo-media">
-            <img src="assets/img/gallery-smoothie-bowl.jpg" alt="Smoothie bowl analyzed by Ratiō" loading="lazy" />
-          </div>
-          <div class="demo-result">
-            <div class="demo-result-head"><span class="demo-cal">312 cal</span><span class="demo-tag">Smoothie bowl</span></div>
-            <div class="demo-macros">
-              <span class="p">9g protein</span>
-              <span class="c">58g carbs</span>
-              <span class="f">6g fat</span>
-            </div>
-          </div>
-        </div>
-      </div>
-      <p class="demo-footnote">Example outputs shown in Ratiō's actual result format. Estimates refine as our nutrition database grows during beta.</p>
     </div>
   </section>
 
   <!-- ============ FAQ ============ -->
-  <section id="faq">
+  <section class="section" id="faq" style="padding-top: 24px;">
     <div class="wrap">
-      <div class="section-head" data-reveal>
+      <div class="section-head center" data-reveal>
         <span class="eyebrow"><span class="dot"></span>FAQ</span>
         <h2>Good to know</h2>
       </div>
-      <div class="quote-strip" data-reveal>
-        <div class="quote-card">
-          <h3 style="font-size:16px; font-family:'Fraunces',serif; margin-bottom:8px;">How accurate is the AI, really?</h3>
-          <p class="body" style="margin-bottom:0;">Ratiō is trained specifically for portion and ingredient estimation, then cross-referenced against a verified nutrition database — so you get restaurant-and-homemade-meal accuracy, not a rough guess.</p>
-        </div>
-        <div class="quote-card">
-          <h3 style="font-size:16px; font-family:'Fraunces',serif; margin-bottom:8px;">When does Rati<span class="o-mac">o</span> launch?</h3>
-          <p class="body" style="margin-bottom:0;">We're finishing iOS testing now. Waitlist members get early access before the public App Store launch, plus a founding-member discount.</p>
-        </div>
-        <div class="quote-card">
-          <h3 style="font-size:16px; font-family:'Fraunces',serif; margin-bottom:8px;">Do I need to weigh my food?</h3>
-          <p class="body" style="margin-bottom:0;">No. Ratiō estimates portions visually. You can always fine-tune a result, but most people never need to.</p>
-        </div>
-        <div class="quote-card">
-          <h3 style="font-size:16px; font-family:'Fraunces',serif; margin-bottom:8px;">Is my data private?</h3>
-          <p class="body" style="margin-bottom:0;">Yes — photos are processed to extract nutrition data. We never sell your photos, and we only share them with the vendors who help power the AI analysis, never for advertising. See our <a href="privacy.html" style="color:var(--green); font-weight:600;">Privacy Policy</a> for full details.</p>
-        </div>
+      <div class="faq">
+        <details>
+          <summary>Who is Ratiō for?<span class="chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span></summary>
+          <div class="answer">High school, college and professional athletic programs: head coaches, strength and conditioning staff, athletic directors, and the athletes they train. It also works for anyone who just wants to track their own nutrition.</div>
+        </details>
+        <details>
+          <summary>How do athletes join a team?<span class="chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span></summary>
+          <div class="answer">Every team has an athlete code. Athletes enter it in the app, or scan the team's QR code, and they're on the roster. Coaches can add other staff with a separate coach code.</div>
+        </details>
+        <details>
+          <summary>Can coaches see what athletes eat?<span class="chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span></summary>
+          <div class="answer">Only if the athlete shares it, and only totals plus the names and amounts of foods. Meal photos, weight and body measurements are never shown to coaches. Athletes can turn nutrition sharing off at any time. See <a href="#privacy">what coaches see</a>.</div>
+        </details>
+        <details data-web-only>
+          <summary>Can I use Ratiō on a computer?<span class="chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span></summary>
+          <div class="answer">Yes. Sign in at <a href="https://app.ratiohealthapp.com/">app.ratiohealthapp.com</a> with the same account you use on your phone. On a big screen, coaches get the full calendar, roster table and session builder. Snapping meals and logging sets works best in the iPhone app.</div>
+        </details>
+        <details>
+          <summary>How accurate is the photo logging?<span class="chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span></summary>
+          <div class="answer">Ratiō uses AI to identify each food and estimate the portion from the photo. Like any estimate it can be off, so every item and number can be edited before you save — and packaged foods can be scanned by barcode for label values.</div>
+        </details>
+        <details>
+          <summary>Is Ratiō medical advice?<span class="chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span></summary>
+          <div class="answer">No. Ratiō is a general wellness and training tool, not a medical device. Targets are based on published guidelines and cited in the app, but athletes with medical conditions or a history of disordered eating should work with a doctor or registered dietitian. See our <a href="terms.html">Terms of Service</a>.</div>
+        </details>
       </div>
     </div>
   </section>
 
   <!-- ============ FINAL CTA ============ -->
-  <section id="waitlist">
-    <div class="wrap">
-      <div class="final-cta" data-reveal>
-        <span class="eyebrow"><span class="dot"></span>Join 340+ on the waitlist</span>
-        <h2>Start losing weight without losing your patience.</h2>
-        <p>Be first in line when Ratiō launches on iOS. No spam — just one email when it's ready.</p>
-        <form class="waitlist-form" id="waitlist-form-2" name="waitlist" method="POST" data-netlify="true" data-netlify-honeypot="bot-field">
-          <input type="hidden" name="form-name" value="waitlist" />
-          <p class="hp-field"><label>Leave this field blank: <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
-          <input type="email" name="email" id="waitlist-email-2" placeholder="you@email.com" required aria-label="Email address" />
-          <button type="submit" class="btn btn-primary">Get early access</button>
-        </form>
-        <div class="form-success" id="form-success-2">
-          <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="#2F4B3C"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#F4F1E8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          You're on the list — we'll email you when Ratiō launches.
-        </div>
-        <span class="form-note">Free to join. Unsubscribe anytime.</span>
-      </div>
+  <section class="band on-dark final" style="margin-bottom: 16px;">
+    <svg class="hero-arc" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="80" fill="none" stroke="url(#arcGrad)" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="230 400" transform="rotate(150 100 100)"/></svg>
+    <span class="eyebrow"><span class="dot"></span>Ratiō for teams</span>
+    <h2>Get your program on Ratiō.</h2>
+    <p>Set up your teams, invite your athletes, and program next week tonight.</p>
+    <div class="hero-actions">
+      <a href="https://app.ratiohealthapp.com/" class="btn btn-light btn-lg" data-app-link>Get started</a>
+      <a href="https://app.ratiohealthapp.com/" class="btn btn-outline-light btn-lg" data-app-link>Sign in</a>
     </div>
   </section>
 </main>
@@ -476,28 +422,27 @@
     <div class="footer-top">
       <div class="footer-brand">
         <a href="/" class="brand">
-          <svg class="brand-mark" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect width="64" height="64" rx="18" fill="#2F4B3C"/>
-            <circle cx="32" cy="32" r="19" fill="none" stroke="#F4F1E8" stroke-width="5" opacity="0.35"/>
-            <circle cx="32" cy="32" r="19" fill="none" stroke="#E0A183" stroke-width="5" stroke-dasharray="119.4" stroke-dashoffset="42" stroke-linecap="round" transform="rotate(-90 32 32)"/>
-          </svg>
-          <span class="brand-name">Rati<span class="o-mac">o</span></span>
+          <img class="brand-mark" src="assets/app/icon-128.png" alt="" width="34" height="34" />
+          <span class="brand-name">Ratiō</span>
         </a>
-        <p>The AI macro tracker built for people who want to lose weight without logging their life away.</p>
-        <div class="footer-social">
-          <a href="#" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="#262521" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="#262521" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1" fill="#262521"/></svg></a>
-          <a href="#" aria-label="TikTok"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M14 3v10.5a3.5 3.5 0 11-3-3.46" stroke="#262521" stroke-width="1.6" stroke-linecap="round"/><path d="M14 3c.5 2.5 2 4 5 4.2" stroke="#262521" stroke-width="1.6" stroke-linecap="round"/></svg></a>
-          <a href="#" aria-label="X"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M4 4l16 16M20 4L4 20" stroke="#262521" stroke-width="1.6" stroke-linecap="round"/></svg></a>
-        </div>
+        <p>Training and nutrition for athletes, built for the coaches who program them.</p>
       </div>
       <div class="footer-cols">
         <div class="footer-col">
           <h5>Product</h5>
           <ul>
-            <li><a href="#how-it-works">How it works</a></li>
-            <li><a href="#compare">Compare</a></li>
-            <li><a href="#accuracy">Proof</a></li>
+            <li><a href="#coaches">For coaches</a></li>
+            <li><a href="#athletes">For athletes</a></li>
+            <li><a href="#nutrition">Nutrition</a></li>
             <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Get Ratiō</h5>
+          <ul>
+            <li><a href="https://app.ratiohealthapp.com/" data-app-link>Sign in</a></li>
+            <li><a href="https://app.ratiohealthapp.com/" data-app-link>Create an account</a></li>
+            <li><a href="https://apps.apple.com/us/app/rati%C5%8D-ai-calorie-tracker/id6790632661" target="_blank" rel="noopener">iPhone app</a></li>
           </ul>
         </div>
         <div class="footer-col">
@@ -505,7 +450,6 @@
           <ul>
             <li><a href="support.html">Support</a></li>
             <li><a href="mailto:info@ratiohealthapp.com">Contact</a></li>
-            <li><a href="#waitlist">Waitlist</a></li>
           </ul>
         </div>
         <div class="footer-col">
@@ -513,14 +457,14 @@
           <ul>
             <li><a href="privacy.html">Privacy Policy</a></li>
             <li><a href="terms.html">Terms of Service</a></li>
-            <li><a href="privacy.html#data-deletion">Data Deletion</a></li>
+            <li><a href="delete-account.html">Delete your account</a></li>
           </ul>
         </div>
       </div>
     </div>
     <div class="footer-bottom">
       <span>© 2026 Ratiō. All rights reserved.</span>
-      <span>Made for people starting over, not starting a competition.</span>
+      <span>Built for Athletes.</span>
     </div>
   </div>
 </footer>
