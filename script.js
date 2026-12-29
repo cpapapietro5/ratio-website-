@@ -1,20 +1,7 @@
 // ---------- App links ----------
-// Every Sign in / Get started / Create an account link carries data-app-link and is written with
-// the web app's address. app.ratiohealthapp.com isn't live yet (it doesn't resolve), so until it
-// is, those links open the App Store instead — no button on the site leads nowhere. When the web
-// app ships, set WEB_APP_LIVE to true and the links go back to their written address.
-const WEB_APP_LIVE = false;
-const APP_STORE_URL = "https://apps.apple.com/us/app/rati%C5%8D-ai-calorie-tracker/id6790632661";
-if (!WEB_APP_LIVE) {
-  document.querySelectorAll("a[data-app-link]").forEach((a) => {
-    a.href = APP_STORE_URL;
-    a.target = "_blank";
-    a.rel = "noopener";
-  });
-  // Sentences that send people to the web app's address (account deletion, support, the FAQ) are
-  // marked data-web-only and stay hidden until there is something at that address.
-  document.querySelectorAll("[data-web-only]").forEach((el) => { el.hidden = true; });
-}
+// "Sign in" links go to the web app at /app/ (an Expo web export of the Ratiō app, built with
+// `npm run build:web:site` in the app repo and copied into app/). "Get started" and "Create an
+// account" go to the App Store: plans and the free trial start in the iPhone app.
 
 // ---------- Nav: scrolled state, and dark-over-hero → light below it ----------
 const nav = document.getElementById("nav");
